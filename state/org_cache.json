@@ -1072,7 +1072,7 @@
 "manual": false,
 "name": "Abbot School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MA",
 "status": "error",
 "website": "http://as.westfordk12.us/pages/index"
@@ -1943,6 +1943,20 @@
 "requests": 0,
 "state": "",
 "status": "found",
+"website": ""
+},
+"academy for discovery at lakewood|norfolk|VA": {
+"checked": "2026-12-13",
+"city": "Norfolk",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Academy for Discovery at Lakewood",
+"phone": "",
+"requests": 0,
+"state": "VA",
+"status": "no_website",
 "website": ""
 },
 "academy for dramatic arts|olmsted falls|OH": {
@@ -4059,6 +4073,20 @@
 "status": "no_website",
 "website": ""
 },
+"ada high school|ada|OK": {
+"checked": "2026-12-13",
+"city": "Ada",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Ada High School",
+"phone": "",
+"requests": 0,
+"state": "OK",
+"status": "no_website",
+"website": ""
+},
 "ada junior high school|ada|OK": {
 "checked": "2026-09-22",
 "city": "Ada",
@@ -4676,7 +4704,7 @@
 "website": "http://www.saisd.net/schools/advancedacademy"
 },
 "adventure theatre mtc amateur|glen echo|MD": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Glen Echo",
 "email": "",
 "facebook": "",
@@ -4684,13 +4712,13 @@
 "manual": false,
 "name": "Adventure Theatre-mtc (amateur)",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "MD",
 "status": "error",
 "website": "http://www.adventuretheatre.com"
 },
 "adventure theatre mtc|glen echo|MD": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Glen Echo",
 "email": "",
 "facebook": "",
@@ -4698,7 +4726,7 @@
 "manual": false,
 "name": "Adventure Theatre MTC",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "MD",
 "status": "error",
 "website": "http://www.adventuretheatre.com"
@@ -10052,7 +10080,7 @@
 "website": ""
 },
 "amherst recreation|amherst|MA": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Amherst",
 "email": "",
 "facebook": "",
@@ -10060,7 +10088,7 @@
 "manual": false,
 "name": "Amherst Recreation",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "MA",
 "status": "error",
 "website": "http://www.amherstacts.org"
@@ -10318,7 +10346,7 @@
 "website": ""
 },
 "anamosa community high school|anamosa|IA": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Anamosa",
 "email": "",
 "facebook": "",
@@ -10326,7 +10354,7 @@
 "manual": false,
 "name": "Anamosa Community High School",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "IA",
 "status": "error",
 "website": "http://www.anamosa.k12.ia.us/ahs/ahs.html"
@@ -10774,7 +10802,7 @@
 "manual": false,
 "name": "Andrew Jackson High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "SC",
 "status": "error",
 "website": "http://www.lcsd.k12.sc.us"
@@ -13468,7 +13496,7 @@
 "website": ""
 },
 "archer high school|lawrenceville|GA": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Lawrenceville",
 "email": "",
 "facebook": "",
@@ -13476,7 +13504,7 @@
 "manual": false,
 "name": "Archer High School",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "GA",
 "status": "error",
 "website": "http://www.archerdrama.com"
@@ -14694,7 +14722,7 @@
 "manual": false,
 "name": "Arms Wide Open",
 "phone": "(619) 741-4363",
-"requests": 3,
+"requests": 0,
 "state": "CA",
 "status": "found",
 "website": "http://mthelixpark.org"
@@ -14820,7 +14848,7 @@
 "manual": false,
 "name": "Army Entertainment-soldiers'theatre",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "AE",
 "status": "error",
 "website": "http://www.vicenzamwr.com/theatre.html"
@@ -16352,7 +16380,7 @@
 "website": "http://www.artsinmotiontheater.com"
 },
 "arts in motion|north conway|NH": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "North Conway",
 "email": "",
 "facebook": "",
@@ -16360,7 +16388,7 @@
 "manual": false,
 "name": "Arts In Motion",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "NH",
 "status": "error",
 "website": "http://www.khsmwv.com/"
@@ -17788,7 +17816,7 @@
 "manual": false,
 "name": "Assumption Parish School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MO",
 "status": "error",
 "website": "http://www.assumptionstl.org"
@@ -20034,7 +20062,7 @@
 "website": ""
 },
 "avenues world school|new york|NY": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "New York",
 "email": "",
 "facebook": "",
@@ -20042,7 +20070,7 @@
 "manual": false,
 "name": "Avenues: The World School",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "NY",
 "status": "error",
 "website": "http://www.avenues-ny.org"
@@ -22100,7 +22128,7 @@
 "manual": false,
 "name": "Baltimore City College High School",
 "phone": "(410) 396-6557",
-"requests": 1,
+"requests": 0,
 "state": "MD",
 "status": "found",
 "website": "http://baltimorecitycollege.us"
@@ -22242,6 +22270,20 @@
 "phone": "",
 "requests": 0,
 "state": "ID",
+"status": "no_website",
+"website": ""
+},
+"bancroft village playhouse|bancroft|ON": {
+"checked": "2026-12-13",
+"city": "Bancroft",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "The Bancroft Village Playhouse",
+"phone": "",
+"requests": 0,
+"state": "ON",
 "status": "no_website",
 "website": ""
 },
@@ -24010,7 +24052,7 @@
 "website": ""
 },
 "basis ahwatukee charter school|phoenix|AZ": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Phoenix",
 "email": "",
 "facebook": "",
@@ -24018,7 +24060,7 @@
 "manual": false,
 "name": "Basis Ahwatukee Charter School",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "AZ",
 "status": "error",
 "website": "http://www.basisahwatukee.org"
@@ -28596,7 +28638,7 @@
 "manual": false,
 "name": "Ben Porat Yosef",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NJ",
 "status": "error",
 "website": "https://welcome.benporatyosef.org"
@@ -32801,6 +32843,20 @@
 "status": "found",
 "website": "https://bishoppinkham.cbe.ab.ca/"
 },
+"bishop rosecrans high school|zanesville|OH": {
+"checked": "2026-12-13",
+"city": "Zanesville",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Bishop Rosecrans High School",
+"phone": "",
+"requests": 0,
+"state": "OH",
+"status": "no_website",
+"website": ""
+},
 "bishop ryan catholic secondary school|hamilton|ON": {
 "checked": "2026-08-17",
 "city": "",
@@ -34812,7 +34868,7 @@
 "manual": false,
 "name": "Bloomfield High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NM",
 "status": "error",
 "website": "http://www.bhstheatre.org"
@@ -38200,7 +38256,7 @@
 "manual": false,
 "name": "Braddock Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MD",
 "status": "error",
 "website": "http://boe.allconet.org/users/br/"
@@ -40552,7 +40608,7 @@
 "manual": false,
 "name": "Bridgewater Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MA",
 "status": "error",
 "website": "http://www.bridge-rayn.org/bridgewatermiddle.cfm"
@@ -47636,7 +47692,7 @@
 "manual": false,
 "name": "Cactus Youth Theatre",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NV",
 "status": "error",
 "website": "http://cactusyouththeatrenv.com"
@@ -48616,7 +48672,7 @@
 "manual": false,
 "name": "California Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "CA",
 "status": "error",
 "website": "http://www.calmiddle.org"
@@ -48678,7 +48734,7 @@
 "website": ""
 },
 "california state univ long beach|long beach|CA": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Long Beach",
 "email": "",
 "facebook": "",
@@ -48686,7 +48742,7 @@
 "manual": false,
 "name": "California State Univ Long Beach",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "CA",
 "status": "error",
 "website": "http://www.csulb/theatre-arts"
@@ -49750,7 +49806,7 @@
 "manual": false,
 "name": "Camden Rockport Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "ME",
 "status": "error",
 "website": "http://www.fivetowns.net/crms/crms/index.html"
@@ -52746,7 +52802,7 @@
 "manual": false,
 "name": "Carl Sandburg Middle School",
 "phone": "(703) 799-6244",
-"requests": 3,
+"requests": 0,
 "state": "VA",
 "status": "found",
 "website": "http://csmsdramaproductions.weebly.com"
@@ -52858,7 +52914,7 @@
 "manual": false,
 "name": "Carleton Washburne Junior High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "IL",
 "status": "error",
 "website": "http://www.winnetka.k12.il.us/cw"
@@ -54823,6 +54879,20 @@
 "status": "no_website",
 "website": ""
 },
+"cascade high school turner or|turner|OR": {
+"checked": "2026-12-13",
+"city": "Turner",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Cascade High School Turner, OR",
+"phone": "",
+"requests": 0,
+"state": "OR",
+"status": "no_website",
+"website": ""
+},
 "cascade high school|cascade|IA": {
 "checked": "2026-08-17",
 "city": "",
@@ -56134,7 +56204,7 @@
 "manual": false,
 "name": "Cavelero Mid High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "WA",
 "status": "error",
 "website": "http://lkstevens.wednet.edu/cmh"
@@ -62700,7 +62770,7 @@
 "manual": false,
 "name": "Charles Armstrong School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "CA",
 "status": "error",
 "website": "http://baysidetheater.com/theater/index.html"
@@ -65547,6 +65617,20 @@
 "status": "error",
 "website": "http://www.chstheater.net"
 },
+"chief joseph middle school|richland|WA": {
+"checked": "2026-12-13",
+"city": "Richland",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Chief Joseph Middle School",
+"phone": "",
+"requests": 0,
+"state": "WA",
+"status": "no_website",
+"website": ""
+},
 "chief joseph school of arts|meridian|ID": {
 "checked": "2026-12-04",
 "city": "Meridian",
@@ -66844,7 +66928,7 @@
 "manual": false,
 "name": "Chris Hadfield Public School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "ON",
 "status": "error",
 "website": "http://www.ddsb.ca/school/chrishadfield/pages/default.aspx"
@@ -70348,6 +70432,20 @@
 "state": "GA",
 "status": "error",
 "website": "https://www.csdecatur.net/clairemont"
+},
+"clairemont high school|san diego|CA": {
+"checked": "2026-12-13",
+"city": "San Diego",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Clairemont High School",
+"phone": "",
+"requests": 0,
+"state": "CA",
+"status": "no_website",
+"website": ""
 },
 "clairton elementary school|clairton|PA": {
 "checked": "2026-10-03",
@@ -74726,7 +74824,7 @@
 "manual": false,
 "name": "Colleton County High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "SC",
 "status": "error",
 "website": "http://www.sshs.colleton.k12.sc.us"
@@ -79374,7 +79472,7 @@
 "manual": false,
 "name": "Conway Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "FL",
 "status": "error",
 "website": "http://www.cms.ocps.net/"
@@ -80732,7 +80830,7 @@
 "manual": false,
 "name": "Cornerstone Christian School",
 "phone": "(916) 334-6236",
-"requests": 2,
+"requests": 0,
 "state": "CA",
 "status": "found",
 "website": "http://cornerstonechristian.org"
@@ -81782,7 +81880,7 @@
 "manual": false,
 "name": "Cottonwood Elementary",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "KS",
 "status": "error",
 "website": "https://www.usd480.net/o/liberal-high"
@@ -82320,7 +82418,7 @@
 "website": ""
 },
 "courtyard theater group|broken arrow|OK": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Broken Arrow",
 "email": "",
 "facebook": "",
@@ -82328,7 +82426,7 @@
 "manual": false,
 "name": "Courtyard Theater Group",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "OK",
 "status": "error",
 "website": "http://www.bapac.org"
@@ -82598,6 +82696,20 @@
 "state": "",
 "status": "no_website",
 "website": ""
+},
+"coventry high school|coventry|RI": {
+"checked": "2026-12-13",
+"city": "Coventry",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Coventry High School",
+"phone": "",
+"requests": 1,
+"state": "RI",
+"status": "error",
+"website": "http://coventryschools.net"
 },
 "covey theater|syracuse|NY": {
 "checked": "2026-08-17",
@@ -84582,7 +84694,7 @@
 "manual": false,
 "name": "Crestwood Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MI",
 "status": "error",
 "website": "http://www.kentwoodps.org/ourschools/crestwoodmiddleschool/"
@@ -94928,7 +95040,7 @@
 "manual": false,
 "name": "Divine Savior Holy Angels High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "WI",
 "status": "error",
 "website": "http://www.dsha.k12.wi.us"
@@ -95446,7 +95558,7 @@
 "manual": false,
 "name": "Dodgeland School District",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "WI",
 "status": "error",
 "website": "http://www.dodgeland.k12.wi.us"
@@ -96348,7 +96460,7 @@
 "website": ""
 },
 "double peak k 8 school|san marcos|CA": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "San Marcos",
 "email": "",
 "facebook": "",
@@ -96356,7 +96468,7 @@
 "manual": false,
 "name": "Double Peak K-8 School",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "CA",
 "status": "error",
 "website": "http://doublepeakschool.smu.org"
@@ -99856,7 +99968,7 @@
 "manual": false,
 "name": "E Ethel Little School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MA",
 "status": "error",
 "website": "http://little.north-reading.k12.ma.us/pages/index"
@@ -103893,6 +104005,20 @@
 "status": "no_website",
 "website": ""
 },
+"ed stafford theatre|la junta|CO": {
+"checked": "2026-12-13",
+"city": "La Junta",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Ed Stafford Theatre",
+"phone": "",
+"requests": 0,
+"state": "CO",
+"status": "no_website",
+"website": ""
+},
 "ed von tobel middle school|las vegas|NV": {
 "checked": "2026-08-17",
 "city": "",
@@ -105784,7 +105910,7 @@
 "website": ""
 },
 "el camino real high school|woodland hills|CA": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Woodland Hills",
 "email": "",
 "facebook": "",
@@ -105792,7 +105918,7 @@
 "manual": false,
 "name": "El Camino Real High School",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "CA",
 "status": "error",
 "website": "http://www.ecrchsdrama.org"
@@ -106744,7 +106870,7 @@
 "manual": false,
 "name": "Elizabeth Mellick Baker Elementary School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NY",
 "status": "error",
 "website": "http://www.greatneck.k12.ny.us/gnps/emb/bakerhomepage/index.htm"
@@ -107584,7 +107710,7 @@
 "manual": false,
 "name": "Elm Creek Elementary School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MN",
 "status": "error",
 "website": "https://mgms.osseoschools.org/"
@@ -120730,7 +120856,7 @@
 "manual": false,
 "name": "Fort Dodge Middle School",
 "phone": "(515) 576-1161",
-"requests": 1,
+"requests": 0,
 "state": "IA",
 "status": "found",
 "website": "http://www.fdschools.org"
@@ -122116,7 +122242,7 @@
 "manual": false,
 "name": "Frances Ellen Watkins Harper Junior High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "CA",
 "status": "error",
 "website": "http://www.djusd.k12.ca.us/harper/"
@@ -127450,7 +127576,7 @@
 "manual": false,
 "name": "Garden City Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NY",
 "status": "error",
 "website": "http://www.gardencity.k12.ny.us/middleschoolrm1.htm"
@@ -127662,6 +127788,20 @@
 "phone": "",
 "requests": 0,
 "state": "CA",
+"status": "no_website",
+"website": ""
+},
+"gardner edgerton high school auditorium|gardner|KS": {
+"checked": "2026-12-13",
+"city": "Gardner",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Gardner-Edgerton High School Auditorium",
+"phone": "",
+"requests": 0,
+"state": "KS",
 "status": "no_website",
 "website": ""
 },
@@ -128883,6 +129023,20 @@
 "status": "no_website",
 "website": ""
 },
+"gateway regional arts center|mount sterling|KY": {
+"checked": "2026-12-13",
+"city": "Mount Sterling",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Gateway Regional Arts Center",
+"phone": "",
+"requests": 0,
+"state": "KY",
+"status": "no_website",
+"website": ""
+},
 "gateway regional arts center|mt sterling|KY": {
 "checked": "2026-08-17",
 "city": "",
@@ -129158,7 +129312,7 @@
 "manual": false,
 "name": "Gemini Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "IL",
 "status": "error",
 "website": "https://www.emsd63.org/page/11"
@@ -138669,6 +138823,20 @@
 "status": "found",
 "website": "http://gsdchristiansene.weebly.com/"
 },
+"greene block studios|waterville|ME": {
+"checked": "2026-12-13",
+"city": "Waterville",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Greene Block Studios",
+"phone": "",
+"requests": 0,
+"state": "ME",
+"status": "no_website",
+"website": ""
+},
 "greene central school|greene|IA": {
 "checked": "2026-12-10",
 "city": "Greene",
@@ -141982,7 +142150,7 @@
 "manual": false,
 "name": "Haisley Elementary",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MI",
 "status": "error",
 "website": "http://haisleypto.org"
@@ -144536,7 +144704,7 @@
 "website": ""
 },
 "hardin county schools performing arts center|elizabethtown|KY": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Elizabethtown",
 "email": "",
 "facebook": "",
@@ -144544,7 +144712,7 @@
 "manual": false,
 "name": "Hardin County Schools Performing Arts Center",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "KY",
 "status": "error",
 "website": "http://www.thepac.net/index.asp"
@@ -147414,7 +147582,7 @@
 "manual": false,
 "name": "Haviland Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NY",
 "status": "error",
 "website": "http://www.hydeparkschools.org"
@@ -150088,7 +150256,7 @@
 "manual": false,
 "name": "Herbert Clark Hoover Elementary School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MA",
 "status": "error",
 "website": "http://www.melroseschools.com/hoover/index.cfm"
@@ -150214,7 +150382,7 @@
 "manual": false,
 "name": "Herget Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "IL",
 "status": "error",
 "website": "http://www.sd129.org/herget/"
@@ -156164,7 +156332,7 @@
 "manual": false,
 "name": "Holt Elementary School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "UT",
 "status": "error",
 "website": "http://www.davis.k12.ut.us/holtel/hawkhome.htm"
@@ -158740,7 +158908,7 @@
 "manual": false,
 "name": "Horace Mann Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "WI",
 "status": "error",
 "website": "http://www.sheboygan.k12.wi.us/hmann/"
@@ -159706,7 +159874,7 @@
 "manual": false,
 "name": "Howe Hall Arts Infused Magnet School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "SC",
 "status": "error",
 "website": "http://www.berkeley.k12.sc.us/aims.cfm"
@@ -159874,7 +160042,7 @@
 "manual": false,
 "name": "Hsa Belmont (horizon Science Academy)",
 "phone": "(773) 237-2702",
-"requests": 2,
+"requests": 0,
 "state": "IL",
 "status": "found",
 "website": "http://www.hsabelmont.org"
@@ -160958,7 +161126,7 @@
 "website": ""
 },
 "huntingtown high little theatre|huntingtown|MD": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Huntingtown",
 "email": "",
 "facebook": "",
@@ -160966,7 +161134,7 @@
 "manual": false,
 "name": "Huntingtown High Little Theatre",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "MD",
 "status": "error",
 "website": "http://www.calvertnet.k12.md.us/schools/schoolhomepages/hhs.shtml"
@@ -162954,7 +163122,7 @@
 "manual": false,
 "name": "Immanuel Lutheran Church And School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MO",
 "status": "error",
 "website": "http://www.ilscw.net"
@@ -163324,7 +163492,7 @@
 "website": ""
 },
 "independence community theatre|independence|OH": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Independence",
 "email": "",
 "facebook": "",
@@ -163332,7 +163500,7 @@
 "manual": false,
 "name": "Independence Community Theatre",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "OH",
 "status": "error",
 "website": "http://www.independencetheatre.org"
@@ -166222,7 +166390,7 @@
 "website": ""
 },
 "irvine high school|irvine|CA": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Irvine",
 "email": "",
 "facebook": "",
@@ -166230,7 +166398,7 @@
 "manual": false,
 "name": "Irvine High School",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "CA",
 "status": "error",
 "website": "http://www.irvinehighdrama.org"
@@ -166360,6 +166528,20 @@
 "state": "",
 "status": "found",
 "website": ""
+},
+"irvington town hall theater|irvington|NY": {
+"checked": "2026-12-13",
+"city": "Irvington",
+"email": "",
+"facebook": "https://www.facebook.com/IrvingtonTheater",
+"instagram": "https://www.instagram.com/irvingtontheater/",
+"manual": false,
+"name": "Irvington Town Hall Theater",
+"phone": "",
+"requests": 3,
+"state": "NY",
+"status": "not_found",
+"website": "https://www.irvingtontheater.com/"
 },
 "irwin county auditorium|ocilla|": {
 "checked": "2026-08-17",
@@ -166636,7 +166818,7 @@
 "manual": false,
 "name": "Isaac School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "CT",
 "status": "error",
 "website": "http://www.isaacschool.org/"
@@ -170430,7 +170612,7 @@
 "manual": false,
 "name": "Jefferson Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "IL",
 "status": "error",
 "website": "http://www.d45.dupage.k12.il.us"
@@ -172908,7 +173090,7 @@
 "manual": false,
 "name": "John G Borden Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NY",
 "status": "error",
 "website": "http://www.wallkillcsd.k12.ny.us/wms/default.htm"
@@ -172978,7 +173160,7 @@
 "manual": false,
 "name": "John Glenn Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MA",
 "status": "error",
 "website": "http://www.bedfordps.org/jgms"
@@ -173286,7 +173468,7 @@
 "manual": false,
 "name": "John Lewis Childs Elementary School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NY",
 "status": "error",
 "website": "http://www.floralpark.k12.ny.us"
@@ -174112,7 +174294,7 @@
 "manual": false,
 "name": "Johnson County Arts and Heritage Center",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "KS",
 "status": "error",
 "website": "http://www.theabarnplayers.org"
@@ -174854,7 +175036,7 @@
 "manual": false,
 "name": "Jordan Small Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "ME",
 "status": "error",
 "website": "http://www.windhamraymondschools.org/jsms/default.html"
@@ -183021,6 +183203,20 @@
 "status": "no_website",
 "website": ""
 },
+"knox school|st james|MO": {
+"checked": "2026-12-13",
+"city": "ST. JAMES",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "KNOX SCHOOL",
+"phone": "",
+"requests": 0,
+"state": "MO",
+"status": "no_website",
+"website": ""
+},
 "knox school|st james|NY": {
 "checked": "2026-09-16",
 "city": "ST. JAMES",
@@ -185186,7 +185382,7 @@
 "manual": false,
 "name": "Lagrange Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NY",
 "status": "error",
 "website": "http://www.teacherweb.com/ny/arlington/lagrangemiddleschool/sdhp"
@@ -188504,7 +188700,7 @@
 "manual": false,
 "name": "Lancaster Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NY",
 "status": "error",
 "website": "http://www.lancasterschools.org/lancaster/site/default.asp"
@@ -192998,7 +193194,7 @@
 "manual": false,
 "name": "Leo Yassenoff Jewish Community Center",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "OH",
 "status": "error",
 "website": "http://www.jccgalleryplayers.org"
@@ -197800,7 +197996,7 @@
 "manual": false,
 "name": "Little Chute Intermediate Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "WI",
 "status": "error",
 "website": "http://www.littlechute.k12.wi.us"
@@ -201734,7 +201930,7 @@
 "manual": false,
 "name": "Loudonville High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "OH",
 "status": "error",
 "website": "http://www.theohiothetare.com"
@@ -202560,7 +202756,7 @@
 "manual": false,
 "name": "Lower Gwynedd Elementary School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "PA",
 "status": "error",
 "website": "http://lg.wsdweb.org/"
@@ -203078,7 +203274,7 @@
 "manual": false,
 "name": "Lucille Ball Little Theatre",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NY",
 "status": "error",
 "website": "http://www.designsmiths.net/lucilleball/"
@@ -203946,7 +204142,7 @@
 "manual": false,
 "name": "Lyman Gilmore Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "CA",
 "status": "error",
 "website": "http://www.lymangilmoremuscialtheater.com"
@@ -205155,6 +205351,20 @@
 "status": "no_website",
 "website": ""
 },
+"macintyre park middle school auditorium|thomasville|GA": {
+"checked": "2026-12-13",
+"city": "Thomasville",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "MacIntyre Park Middle School Auditorium",
+"phone": "",
+"requests": 0,
+"state": "GA",
+"status": "no_website",
+"website": ""
+},
 "mack s theatrical washington county playhouse|hagerstown|MD": {
 "checked": "2026-08-17",
 "city": "",
@@ -205612,7 +205822,7 @@
 "manual": false,
 "name": "Madison # 1 Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "AZ",
 "status": "error",
 "website": "http://www.madisoned.org"
@@ -209364,7 +209574,7 @@
 "manual": false,
 "name": "Many But One Christian Performing Arts",
 "phone": "(561) 654-4088",
-"requests": 2,
+"requests": 0,
 "state": "FL",
 "status": "found",
 "website": "http://manybutone.com"
@@ -213718,7 +213928,7 @@
 "manual": false,
 "name": "Maryville Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MO",
 "status": "error",
 "website": "http://www.maryvillek12.mo.us"
@@ -214227,6 +214437,20 @@
 "status": "no_website",
 "website": ""
 },
+"massaponax high school|fredericksburg|VA": {
+"checked": "2026-12-13",
+"city": "Fredericksburg",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Massaponax High School",
+"phone": "",
+"requests": 0,
+"state": "VA",
+"status": "no_website",
+"website": ""
+},
 "massena central high school|massena|NY": {
 "checked": "2026-12-10",
 "city": "Massena",
@@ -214376,7 +214600,7 @@
 "manual": false,
 "name": "Masterworks School Of The Arts",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NC",
 "status": "error",
 "website": "http://www.masterworkschoolofthearts.com"
@@ -224638,7 +224862,7 @@
 "manual": false,
 "name": "Milwaukee Lutheran High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "WI",
 "status": "error",
 "website": "http://www.milwaukeelutheranhs.org"
@@ -225660,7 +225884,7 @@
 "manual": false,
 "name": "Misericordia University",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "PA",
 "status": "error",
 "website": "http://www.misericordia.eduartsandmore"
@@ -226547,6 +226771,20 @@
 "status": "no_website",
 "website": ""
 },
+"modern classics theatre of long island c o bacca|lindenhurst|NY": {
+"checked": "2026-12-13",
+"city": "Lindenhurst",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Modern Classics Theatre Company of Long Island c/o BACCA",
+"phone": "",
+"requests": 0,
+"state": "NY",
+"status": "no_website",
+"website": ""
+},
 "modern prometheans|phoenix|OR": {
 "checked": "2026-08-17",
 "city": "",
@@ -226724,7 +226962,7 @@
 "manual": false,
 "name": "Mohave Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "AZ",
 "status": "error",
 "website": "http://susd.mohave.schoolfusion.us/"
@@ -227622,6 +227860,20 @@
 "phone": "",
 "requests": 0,
 "state": "",
+"status": "no_website",
+"website": ""
+},
+"monsignor milam joseph auditorium|dallas|TX": {
+"checked": "2026-12-13",
+"city": "Dallas",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Monsignor Milam Joseph Auditorium",
+"phone": "",
+"requests": 0,
+"state": "TX",
 "status": "no_website",
 "website": ""
 },
@@ -232464,7 +232716,7 @@
 "manual": false,
 "name": "Mt Elizabeth Secondary School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "BC",
 "status": "error",
 "website": "http://www.mountelizabethsecondary.ca"
@@ -233430,7 +233682,7 @@
 "manual": false,
 "name": "Muir Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MI",
 "status": "error",
 "website": "http://www.huronvalley.k12.mi.us/academics/muir/default.aspx"
@@ -241900,7 +242152,7 @@
 "manual": false,
 "name": "Nightwood Theatre",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "ON",
 "status": "error",
 "website": "http://www.stlc.com"
@@ -242152,7 +242404,7 @@
 "manual": false,
 "name": "Niverville Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MB",
 "status": "error",
 "website": "http://www.nms.hsd.ca"
@@ -244412,7 +244664,7 @@
 "website": "http://ues.nhanover.com"
 },
 "north hardin high school|elizabethtown|KY": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Elizabethtown",
 "email": "",
 "facebook": "",
@@ -244420,7 +244672,7 @@
 "manual": false,
 "name": "North Hardin High School",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "KY",
 "status": "error",
 "website": "http://www.thepac.net/index.asp"
@@ -248410,7 +248662,7 @@
 "manual": false,
 "name": "Northwest High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MO",
 "status": "error",
 "website": "http://www.nwr1.k12.mo.us"
@@ -248928,7 +249180,7 @@
 "manual": false,
 "name": "Northwood Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "IN",
 "status": "error",
 "website": "http://nwms.wanee.k12.in.us/"
@@ -250232,6 +250484,20 @@
 "phone": "",
 "requests": 0,
 "state": "MI",
+"status": "no_website",
+"website": ""
+},
+"numerica performing arts center|wenatchee|WA": {
+"checked": "2026-12-13",
+"city": "Wenatchee",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Numerica Performing Arts Center",
+"phone": "",
+"requests": 0,
+"state": "WA",
 "status": "no_website",
 "website": ""
 },
@@ -253170,7 +253436,7 @@
 "manual": false,
 "name": "Ogden Community High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "IA",
 "status": "error",
 "website": "http://www.ogden.k12.ia.us/high/"
@@ -260190,7 +260456,7 @@
 "website": "https://visitaddison.com/atc/"
 },
 "outcry theatre|plano|TX": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Plano",
 "email": "",
 "facebook": "",
@@ -260198,7 +260464,7 @@
 "manual": false,
 "name": "Outcry Theatre",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "TX",
 "status": "error",
 "website": "https://www.plano.gov/415/courtyard-theater"
@@ -260422,7 +260688,7 @@
 "manual": false,
 "name": "Ovations Dance Repertory Company",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "FL",
 "status": "error",
 "website": "http://hillsborughschools.org"
@@ -264468,7 +264734,7 @@
 "manual": false,
 "name": "Park Maitland School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "FL",
 "status": "error",
 "website": "http://www.drphillipscenter.org"
@@ -267744,7 +268010,7 @@
 "manual": false,
 "name": "Pemberton Elementary School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "VA",
 "status": "error",
 "website": "http://www.henrico.k12.va.us/es/pemberton/"
@@ -272196,7 +272462,7 @@
 "manual": false,
 "name": "Pierz Healy High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MN",
 "status": "error",
 "website": "http://pierz.k12.mn.us"
@@ -275822,7 +276088,7 @@
 "manual": false,
 "name": "Plaza Theatre",
 "phone": "(972) 205-2790",
-"requests": 3,
+"requests": 0,
 "state": "TX",
 "status": "found",
 "website": "http://www.corptheatre.org"
@@ -277348,7 +277614,7 @@
 "manual": false,
 "name": "Pond Road Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NJ",
 "status": "error",
 "website": "http://www.robbinsville.k12.gov"
@@ -279618,6 +279884,20 @@
 "phone": "",
 "requests": 0,
 "state": "",
+"status": "no_website",
+"website": ""
+},
+"poulsbo middle school|poulsbo|WA": {
+"checked": "2026-12-13",
+"city": "Poulsbo",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Poulsbo Middle School",
+"phone": "",
+"requests": 0,
+"state": "WA",
 "status": "no_website",
 "website": ""
 },
@@ -286728,7 +287008,7 @@
 "manual": false,
 "name": "Ramapo High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NJ",
 "status": "error",
 "website": "http://www.rih.org"
@@ -291376,7 +291656,7 @@
 "manual": false,
 "name": "Rice Lake Elementary School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MN",
 "status": "error",
 "website": "https://mgms.osseoschools.org/"
@@ -297738,7 +298018,7 @@
 "website": ""
 },
 "rock valley college|rockford|IL": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Rockford",
 "email": "",
 "facebook": "",
@@ -297746,7 +298026,7 @@
 "manual": false,
 "name": "Rock Valley College",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "IL",
 "status": "error",
 "website": "http://rvcstarlight.com"
@@ -298712,7 +298992,7 @@
 "manual": false,
 "name": "Rodeph Sholom School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NY",
 "status": "error",
 "website": "http://www.rodephsholomschool.org/index.cfm?section_id=12"
@@ -303043,6 +303323,20 @@
 "status": "found",
 "website": "https://asawa.sfusd.edu"
 },
+"ruth asawa school of arts|san francisco|CA": {
+"checked": "2026-12-13",
+"city": "San Francisco",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Ruth Asawa School of the Arts",
+"phone": "",
+"requests": 0,
+"state": "CA",
+"status": "no_website",
+"website": ""
+},
 "ruth b shannon center studio theatre|whittier|CA": {
 "checked": "2026-09-18",
 "city": "Whittier",
@@ -303878,7 +304172,7 @@
 "manual": false,
 "name": "Sacred Heart School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "CT",
 "status": "error",
 "website": "http://sacredheartgroton.org"
@@ -304527,6 +304821,20 @@
 "status": "found",
 "website": "http://www.sjdlschool.com"
 },
+"saint john paul ii academy|boca raton|FL": {
+"checked": "2026-12-13",
+"city": "Boca Raton",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Saint John Paul II Academy",
+"phone": "",
+"requests": 0,
+"state": "FL",
+"status": "no_website",
+"website": ""
+},
 "saint john school|ashtabula|OH": {
 "checked": "2026-09-30",
 "city": "ASHTABULA",
@@ -304900,7 +305208,7 @@
 "manual": false,
 "name": "The Saklan School",
 "phone": "(925) 283-1557",
-"requests": 1,
+"requests": 0,
 "state": "CA",
 "status": "found",
 "website": "http://www.townhalltheatre.com"
@@ -316380,7 +316688,7 @@
 "manual": false,
 "name": "Shipley School- Upper School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "PA",
 "status": "error",
 "website": "http://www.shipleyschool.org"
@@ -316512,7 +316820,7 @@
 "website": ""
 },
 "shoals community theatre zodiac players|florence|AL": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Florence",
 "email": "",
 "facebook": "",
@@ -316520,13 +316828,13 @@
 "manual": false,
 "name": "Shoals Community Theatre/ Zodiac Players",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "AL",
 "status": "error",
 "website": "http://www.shoalstheatre.com"
 },
 "shoals theatre|florence|AL": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Florence",
 "email": "",
 "facebook": "",
@@ -316534,7 +316842,7 @@
 "manual": false,
 "name": "Shoals Theatre",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "AL",
 "status": "error",
 "website": "http://www.shoalstheatre.com"
@@ -316820,7 +317128,7 @@
 "website": ""
 },
 "short north stage|columbus|OH": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Columbus",
 "email": "",
 "facebook": "",
@@ -316828,7 +317136,7 @@
 "manual": false,
 "name": "Short North Stage",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "OH",
 "status": "error",
 "website": "http://www.shortnorthstage.com"
@@ -321468,7 +321776,7 @@
 "website": ""
 },
 "somerset valley players|hillsborough|NJ": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Hillsborough",
 "email": "",
 "facebook": "",
@@ -321476,7 +321784,7 @@
 "manual": false,
 "name": "Somerset Valley Players",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "NJ",
 "status": "error",
 "website": "http://www.svptheatre.org/home_inital.htm"
@@ -323912,7 +324220,7 @@
 "manual": false,
 "name": "South Side High School/music And Drama Dept",
 "phone": "(516) 255-8957",
-"requests": 1,
+"requests": 0,
 "state": "NY",
 "status": "found",
 "website": "http://www.rvcschools.org"
@@ -325734,6 +326042,20 @@
 "phone": "",
 "requests": 0,
 "state": "CA",
+"status": "no_website",
+"website": ""
+},
+"southwest high school|fort worth|TX": {
+"checked": "2026-12-13",
+"city": "FORT WORTH",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "SOUTHWEST HIGH SCHOOL",
+"phone": "",
+"requests": 0,
+"state": "TX",
 "status": "no_website",
 "website": ""
 },
@@ -328286,7 +328608,7 @@
 "website": ""
 },
 "springer theatre|gananoque|ON": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Gananoque",
 "email": "",
 "facebook": "",
@@ -328294,7 +328616,7 @@
 "manual": false,
 "name": "Springer Theatre",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "ON",
 "status": "error",
 "website": "http://www.1000islandsplayhouse.com"
@@ -329022,7 +329344,7 @@
 "manual": false,
 "name": "St Agnes Academy",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NE",
 "status": "error",
 "website": "http://www.stagnesacademy.com"
@@ -330450,7 +330772,7 @@
 "manual": false,
 "name": "St Benedict At Auburndale High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "TN",
 "status": "error",
 "website": "http://www.sbaeagles.org"
@@ -332032,7 +332354,7 @@
 "manual": false,
 "name": "St Edward The Confessor School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "NY",
 "status": "error",
 "website": "http://www.st-edwards.org/school.html"
@@ -332886,7 +333208,7 @@
 "manual": false,
 "name": "St George School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "PA",
 "status": "error",
 "website": "http://www.sgs-online.org/links/navigation.html"
@@ -335378,7 +335700,7 @@
 "manual": false,
 "name": "St Joseph School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "CT",
 "status": "found",
 "website": "http://www.sjsdanbury.org"
@@ -335966,7 +336288,7 @@
 "manual": false,
 "name": "St Laurence Catholic School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "TX",
 "status": "error",
 "website": "http://www.stlaurence.org"
@@ -337660,7 +337982,7 @@
 "manual": false,
 "name": "St Mary School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "IL",
 "status": "error",
 "website": "http://www.stmarymokena.org/stmaryschool2/"
@@ -337884,7 +338206,7 @@
 "manual": false,
 "name": "St Marys College Performing Arts",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "CA",
 "status": "error",
 "website": "http://www.stmarys-ca.edu"
@@ -338094,7 +338416,7 @@
 "manual": false,
 "name": "St Marys Of Kickapoo",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "IL",
 "status": "error",
 "website": "http://www.stmaryskickapoo.com"
@@ -338178,7 +338500,7 @@
 "manual": false,
 "name": "St Marys Visitation Parish School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "WI",
 "status": "error",
 "website": "http://www.stmaryeg.org/school/index.html"
@@ -339410,7 +339732,7 @@
 "manual": false,
 "name": "St Paul Conservatory For Performing Artists",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MN",
 "status": "error",
 "website": "https://wblahs.isd624.org/"
@@ -340306,7 +340628,7 @@
 "manual": false,
 "name": "St Petersburg High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "FL",
 "status": "error",
 "website": "http://www.stpetehigh.com"
@@ -342070,7 +342392,7 @@
 "manual": false,
 "name": "St Vincents Academy",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "GA",
 "status": "error",
 "website": "https://www.trusteestheater.com"
@@ -344716,7 +345038,7 @@
 "manual": false,
 "name": "Starbuck Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "WI",
 "status": "error",
 "website": "http://www.racine.k12.wi.us"
@@ -345014,6 +345336,20 @@
 "state": "MD",
 "status": "error",
 "website": "http://startlighttheatricals.com"
+},
+"starlight theatricals|whiteford|PA": {
+"checked": "2026-12-13",
+"city": "WHITEFORD",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Starlight Theatricals, LLC",
+"phone": "",
+"requests": 0,
+"state": "PA",
+"status": "no_website",
+"website": ""
 },
 "starlighters ii theatre|anamosa|IA": {
 "checked": "2026-08-17",
@@ -347634,7 +347970,7 @@
 "website": ""
 },
 "stonehill auditorium|beachwood|OH": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Beachwood",
 "email": "",
 "facebook": "",
@@ -347642,7 +347978,7 @@
 "manual": false,
 "name": "Stonehill Auditorium",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "OH",
 "status": "error",
 "website": "http://www.mandeljcc.org"
@@ -348120,6 +348456,20 @@
 "phone": "",
 "requests": 0,
 "state": "WI",
+"status": "no_website",
+"website": ""
+},
+"stoughton village player s theater|stoughton|MA": {
+"checked": "2026-12-13",
+"city": "Stoughton",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Stoughton Village Player's Theater",
+"phone": "",
+"requests": 0,
+"state": "MA",
 "status": "no_website",
 "website": ""
 },
@@ -351534,7 +351884,7 @@
 "manual": false,
 "name": "Summit High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "CA",
 "status": "error",
 "website": "http://www.summithigh.net"
@@ -355804,7 +356154,7 @@
 "manual": false,
 "name": "Taylorville Community Senior High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "IL",
 "status": "error",
 "website": "https://tcusd3ths.ss19.sharpschool.com/"
@@ -367228,7 +367578,7 @@
 "manual": false,
 "name": "Trinity Christian Academy",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "KY",
 "status": "error",
 "website": "http://www.trinitlex.org"
@@ -367606,7 +367956,7 @@
 "manual": false,
 "name": "Trinity Lutheran School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "OR",
 "status": "error",
 "website": "https://saints.ludus.com/"
@@ -368152,7 +368502,7 @@
 "manual": false,
 "name": "Troup County Comp High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "GA",
 "status": "error",
 "website": "http://thsdrama.com"
@@ -371904,7 +372254,7 @@
 "manual": false,
 "name": "Unity Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "WI",
 "status": "error",
 "website": "http://www.unity.k12.wi.us/middleschool.asp"
@@ -387752,7 +388102,7 @@
 "manual": false,
 "name": "Weaver Lake Elementary School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "MN",
 "status": "error",
 "website": "https://mgms.osseoschools.org/"
@@ -388046,7 +388396,7 @@
 "manual": false,
 "name": "Webster Middle School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "WI",
 "status": "error",
 "website": "http://www.cedarburg.k12.wi.us/display/router.asp?docid=666"
@@ -395177,6 +395527,20 @@
 "status": "no_website",
 "website": ""
 },
+"wheeling high school|wheeling|WV": {
+"checked": "2026-12-13",
+"city": "Wheeling",
+"email": "",
+"facebook": "",
+"instagram": "",
+"manual": false,
+"name": "Wheeling High School",
+"phone": "",
+"requests": 0,
+"state": "WV",
+"status": "no_website",
+"website": ""
+},
 "wheeling middle school|wheeling|WV": {
 "checked": "2026-10-27",
 "city": "Wheeling",
@@ -395578,7 +395942,7 @@
 "manual": false,
 "name": "White Knoll High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "SC",
 "status": "error",
 "website": "http://www.lexington1.net/wkhs"
@@ -396494,7 +396858,7 @@
 "website": "https://www.auroraartstheatre.com/"
 },
 "wichita childrens theatre|wichita|KS": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Wichita",
 "email": "",
 "facebook": "",
@@ -396502,7 +396866,7 @@
 "manual": false,
 "name": "Wichita Childrens Theatre",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "KS",
 "status": "error",
 "website": "http://www.wctdc.com"
@@ -398720,7 +399084,7 @@
 "website": ""
 },
 "willink middle school|webster|NY": {
-"checked": "2026-12-06",
+"checked": "2026-12-13",
 "city": "Webster",
 "email": "",
 "facebook": "",
@@ -398728,7 +399092,7 @@
 "manual": false,
 "name": "Willink Middle School",
 "phone": "",
-"requests": 0,
+"requests": 1,
 "state": "NY",
 "status": "error",
 "website": "http://www.websterschools.org/willink.cfm"
@@ -402662,7 +403026,7 @@
 "manual": false,
 "name": "Woodland High School",
 "phone": "",
-"requests": 1,
+"requests": 0,
 "state": "GA",
 "status": "error",
 "website": "https://schoolwires.henry.k12.ga.us/wm"
